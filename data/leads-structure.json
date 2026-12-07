@@ -1,0 +1,7 @@
+{
+  "_status": "disabled",
+  "_comment": "Frontend больше не сохраняет заявки в localStorage.",
+  "_reason": "Хранилище браузера не является общей базой и не подтверждает получение заявки владельцем.",
+  "_current_route": "Форма отправляет данные напрямую в Web3Forms; постоянного хранилища в проекте нет.",
+  "_next_step": "Согласовать serverless endpoint и серверную авторизацию по docs/LEAD-ARCHITECTURE.md."
+}

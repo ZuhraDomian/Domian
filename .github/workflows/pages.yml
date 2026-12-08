@@ -1,4 +1,4 @@
-name: Publish temporary Pages
+name: Publish production Pages
 
 on:
   pull_request:
@@ -23,10 +23,10 @@ jobs:
           node-version: 22
           cache: npm
       - run: npm ci
-      - run: npm run build:pages-preview
+      - run: npm run build
       - uses: actions/upload-pages-artifact@v3
         with:
-          path: dist-pages
+          path: dist
   deploy:
     if: github.event_name != 'pull_request'
     needs: build
